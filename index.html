@@ -4,46 +4,55 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark light">
-    <meta name="description" content="Lapotist (小拉). Projects include EtymoVocab, Math Manim Slides, and open-manim-slides.">
+    <meta name="description" content="Projects, contributions, and contact details for Lapotist (小拉).">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lapotist.me/">
     <meta property="og:title" content="Lapotist">
-    <meta property="og:description" content="Projects and contact details for Lapotist (小拉).">
+    <meta property="og:description" content="Projects, contributions, and contact details for Lapotist (小拉).">
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/96067207?v=4">
     <title>Lapotist</title>
     <link rel="canonical" href="https://lapotist.me/">
-    <link rel="stylesheet" href="styles.css?v=20261207">
+    <script src="theme.js?v=1"></script>
+    <link rel="stylesheet" href="styles.css?v=20261207.2">
   </head>
   <body id="top">
     <a class="skip-link" href="#about">Skip to content</a>
 
     <header class="site-header shell">
-      <a class="wordmark" href="#top">lapotist.me</a>
+      <a class="wordmark" href="#top"><span class="wordmark-mark" aria-hidden="true">L/</span> Lapotist</a>
       <nav aria-label="Primary">
         <a href="#work">Projects</a>
+        <a href="#activity">Contributions</a>
         <a href="#socials">Contact</a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" hidden></button>
     </header>
 
-    <main class="shell">
-      <section class="intro" id="about" aria-labelledby="name" tabindex="-1">
+    <main>
+      <section class="intro shell" id="about" aria-labelledby="name" tabindex="-1">
         <div>
+          <p class="profile-alias" lang="zh-Hant">小拉</p>
           <h1 id="name">Lapotist</h1>
-          <p class="bio">I go by <span lang="zh-Hant">小拉</span>. I like games and reverse engineering.</p>
-          <a class="action" href="https://github.com/lapotist">GitHub</a>
+          <p class="bio">I build fun projects.</p>
+          <p class="interests">Cybersecurity, reverse engineering, and games.</p>
+          <div class="intro-actions">
+            <a class="action" href="#work">Projects</a>
+            <a class="action action-secondary" href="mailto:lapotist@gmail.com">Email</a>
+            <a class="action action-secondary" href="https://github.com/lapotist">GitHub</a>
+          </div>
         </div>
         <div class="avatar">
           <img src="assets/avatar.jpg" width="320" height="320" alt="">
         </div>
       </section>
 
-      <section class="section" id="work" aria-labelledby="projects-title">
+      <section class="section shell" id="work" aria-labelledby="projects-title">
         <div class="section-heading">
           <h2 id="projects-title">Projects</h2>
           <a href="https://github.com/lapotist?tab=repositories">All repositories</a>
         </div>
-        <ul class="projects">
-          <li class="project">
+        <ul class="entries">
+          <li class="entry">
             <div>
               <h3><a href="/EtymoVocab/">EtymoVocab</a></h3>
               <p>Look up English words, compare synonyms and antonyms, and trace word origins with interactive maps based on Wiktionary.</p>
@@ -52,32 +61,35 @@
               <li><a href="https://github.com/lapotist/EtymoVocab" aria-label="EtymoVocab source code">Source</a></li>
             </ul>
           </li>
-          <li class="project">
-            <div>
-              <h3><a href="https://github.com/lapotist/math-manim-slides">Math Manim Slides</a></h3>
-              <p>Animated math lessons in Traditional Chinese. The rendered lessons are drafts awaiting independent review.</p>
-            </div>
-            <ul class="project-links" aria-label="Math Manim Slides links">
-              <li><a href="https://github.com/lapotist/math-manim-slides#lesson-examples" aria-label="Math Manim Slides lesson examples">Examples</a></li>
-            </ul>
-          </li>
-          <li class="project">
+          <li class="entry">
             <div>
               <h3><a href="https://github.com/lapotist/open-manim-slides">open-manim-slides</a></h3>
               <p>A starter framework for building presentations with Manim Slides.</p>
             </div>
           </li>
-          <li class="project" id="activity">
-            <div>
-              <h3><a href="https://github.com/jeertmans/manim-slides/pull/664">Manim Slides contribution</a></h3>
-              <p>Fixed a command-line export bug that could leave an HTML presentation blank.</p>
-            </div>
-            <p class="project-date"><time datetime="2026-08-20">Aug 2026</time></p>
-          </li>
         </ul>
       </section>
 
-      <section class="section contact" id="socials" aria-labelledby="contact-title">
+      <section class="section shell" id="activity" aria-labelledby="contributions-title">
+        <h2 id="contributions-title">Contributions</h2>
+        <ul class="entries">
+          <li class="entry">
+            <div>
+              <h3><a href="https://github.com/jeertmans/manim-slides/pull/664">Manim Slides #664</a></h3>
+              <p>Fixed a command-line export bug that could leave an HTML presentation blank.</p>
+            </div>
+            <p class="entry-date"><time datetime="2026-08-20">Aug 2026</time></p>
+          </li>
+        </ul>
+        <details class="more-contributions">
+          <summary>More contributions</summary>
+          <ul class="entries">
+            <!-- Add older verified contributions here as the list grows. -->
+          </ul>
+        </details>
+      </section>
+
+      <section class="section shell contact" id="socials" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <a href="mailto:lapotist@gmail.com">lapotist@gmail.com</a>
       </section>

@@ -1,6 +1,6 @@
 # lapotist.me
 
-Personal homepage for [Lapotist](https://github.com/lapotist), built with HTML and CSS. Project descriptions link to the corresponding repositories.
+Personal homepage for [Lapotist](https://github.com/lapotist), built with HTML and CSS and a small script for the theme switch. Projects and contributions link to their sources.
 
 ## Local preview
 
