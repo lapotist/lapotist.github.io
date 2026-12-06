@@ -1,8 +1,6 @@
 # lapotist.me
 
-Personal profile site for [Lapotist](https://github.com/lapotist), deployed to GitHub Pages.
-
-The site is intentionally front-end only. It uses semantic HTML, responsive CSS, and a small JavaScript layer that loads current public profile, repository, and activity data from the GitHub API. Verified fallback content is included for rate-limited or offline visits.
+Personal homepage for [Lapotist](https://github.com/lapotist), built with HTML and CSS. Project descriptions link to the corresponding repositories.
 
 ## Local preview
 
@@ -10,8 +8,8 @@ The site is intentionally front-end only. It uses semantic HTML, responsive CSS,
 python3 -m http.server 4173
 ```
 
-Then open `http://localhost:4173`.
+Open `http://localhost:4173`. EtymoVocab is deployed from its own repository and is available on the live site.
 
 ## Deployment
 
-Pushing `main` runs `.github/workflows/deploy-pages.yml`. The Pages custom domain must also be set to `lapotist.me` in the repository settings because custom Actions deployments do not configure the domain from `CNAME` alone.
+Pushing `main` runs `.github/workflows/deploy-pages.yml`. The Pages custom domain must also be set to `lapotist.me` in the repository settings.

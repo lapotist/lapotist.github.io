@@ -1,742 +1,91 @@
 <!doctype html>
-<html lang="en" data-theme="dark" data-sound="on">
+<html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#151812">
-    <script>
-      try {
-        const savedTheme = localStorage.getItem("lapotist-theme");
-        const savedSound = localStorage.getItem("lapotist-sound");
-
-        if (savedTheme === "light") {
-          document.documentElement.dataset.theme = "light";
-          document.querySelector('meta[name="theme-color"]').content = "#f3f4ee";
-        }
-
-        if (savedSound === "off") {
-          document.documentElement.dataset.sound = "off";
-        }
-      } catch (error) {
-        // Dark theme and sound-on defaults are already present in the markup.
-      }
-    </script>
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta
-      name="description"
-      content="Lapotist, also known as 小拉, builds fun projects across cybersecurity, reverse engineering, and games."
-    >
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="description" content="Lapotist (小拉). Projects include EtymoVocab, Math Manim Slides, and open-manim-slides.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lapotist.me/">
-    <meta property="og:title" content="Lapotist - developer and builder">
-    <meta
-      property="og:description"
-      content="Cybersecurity, reverse engineering, games. Keeps experimenting."
-    >
+    <meta property="og:title" content="Lapotist">
+    <meta property="og:description" content="Projects and contact details for Lapotist (小拉).">
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/96067207?v=4">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Lapotist - developer and builder">
-    <meta
-      name="twitter:description"
-      content="Cybersecurity, reverse engineering, games. Keeps experimenting."
-    >
-    <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/96067207?v=4">
-    <title>Lapotist - developer and builder</title>
+    <title>Lapotist</title>
     <link rel="canonical" href="https://lapotist.me/">
-    <link rel="preconnect" href="https://avatars.githubusercontent.com">
-    <link rel="preconnect" href="https://api.github.com">
-    <link rel="stylesheet" href="styles.css?v=20260712.2">
-    <script
-      src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"
-      crossorigin="anonymous"
-      integrity="sha384-uTYyvsSSUZeaPhb5RbKlQa0zY/WpX/QHfvg2mczXyBQOpkWPEDy9lczyp+w7SKXu"
-      referrerpolicy="no-referrer"
-      defer
-    ></script>
-    <script src="script.js?v=20260712.2" defer></script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "小拉",
-        "alternateName": "lapotist",
-        "url": "https://lapotist.me/",
-        "image": "https://avatars.githubusercontent.com/u/96067207?v=4",
-        "email": "mailto:lapotist@gmail.com",
-        "sameAs": [
-          "https://github.com/lapotist",
-          "https://www.youtube.com/@lapotist",
-          "https://www.youtube.com/@lapotist0",
-          "https://www.twitch.tv/lapotist",
-          "https://www.instagram.com/lapotist/",
-          "https://www.threads.net/@lapotist",
-          "https://steamcommunity.com/id/lapotist",
-          "https://lapotist-studio.itch.io/",
-          "https://hypixel.net/members/lapotist.6111564/"
-        ]
-      }
-    </script>
+    <link rel="stylesheet" href="styles.css?v=20261207">
   </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
+  <body id="top">
+    <a class="skip-link" href="#about">Skip to content</a>
 
-    <header class="site-header">
-      <nav class="site-nav shell" aria-label="Primary navigation">
-        <a class="wordmark" href="#top" aria-label="Lapotist, back to top">
-          <span class="wordmark-mark" aria-hidden="true">L/</span>
-          <span>Lapotist</span>
-        </a>
-
-        <div class="nav-links">
-          <a href="#work">Work</a>
-          <a href="#about">About</a>
-          <a href="#activity">Activity</a>
-          <a href="#socials">Links</a>
-          <a href="#games">Games</a>
-        </div>
-
-        <div class="nav-actions">
-          <a
-            class="icon-button"
-            href="https://github.com/lapotist"
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="Open Lapotist on GitHub"
-            data-tooltip="GitHub"
-          >
-            <i data-lucide="github" aria-hidden="true"></i>
-          </a>
-          <button
-            class="icon-button"
-            id="sound-toggle"
-            type="button"
-            aria-label="Sound effects"
-            aria-pressed="true"
-            data-tooltip="Mute sound"
-          >
-            <i class="sound-icon sound-icon-on" data-lucide="volume-2" aria-hidden="true"></i>
-            <i class="sound-icon sound-icon-off" data-lucide="volume-x" aria-hidden="true"></i>
-          </button>
-          <button
-            class="icon-button"
-            id="theme-toggle"
-            type="button"
-            aria-label="Switch to light theme"
-            data-tooltip="Light mode, really?"
-          >
-            <i class="theme-icon theme-icon-sun" data-lucide="sun" aria-hidden="true"></i>
-            <i class="theme-icon theme-icon-moon" data-lucide="moon" aria-hidden="true"></i>
-          </button>
-        </div>
+    <header class="site-header shell">
+      <a class="wordmark" href="#top">lapotist.me</a>
+      <nav aria-label="Primary">
+        <a href="#work">Projects</a>
+        <a href="#socials">Contact</a>
       </nav>
     </header>
 
-    <main id="main-content">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-art">
-          <div class="hero-color-block" aria-hidden="true"></div>
-          <div class="hero-portrait">
-            <span class="portrait-label" aria-hidden="true">IDENT / 00</span>
-            <span class="portrait-brackets" aria-hidden="true"></span>
-            <img
-              class="hero-avatar"
-              src="https://avatars.githubusercontent.com/u/96067207?v=4"
-              alt="Illustrated avatar used by Lapotist on GitHub"
-              width="460"
-              height="460"
-              referrerpolicy="no-referrer"
-            >
-          </div>
-          <span class="hero-index" aria-hidden="true">00 / WHOAMI</span>
+    <main class="shell">
+      <section class="intro" id="about" aria-labelledby="name" tabindex="-1">
+        <div>
+          <h1 id="name">Lapotist</h1>
+          <p class="bio">I go by <span lang="zh-Hant">小拉</span>. I like games and reverse engineering.</p>
+          <a class="action" href="https://github.com/lapotist">GitHub</a>
         </div>
-
-        <div class="hero-content shell">
-          <p class="eyebrow reveal">Lapotist / 小拉 <span aria-hidden="true">//</span> online</p>
-          <h1 class="reveal" id="hero-title">Lapotist</h1>
-          <p class="hero-statement reveal">I build fun projects</p>
-          <p class="hero-copy reveal">
-            Cybersecurity, reverse engineering, games. Keeps experimenting.
-          </p>
-          <div class="hero-actions reveal">
-            <a class="button button-primary" href="#work">
-              See selected work
-              <i data-lucide="arrow-down-right" aria-hidden="true"></i>
-            </a>
-            <a
-              class="button button-secondary"
-              href="mailto:lapotist@gmail.com"
-              aria-label="Email Lapotist at lapotist@gmail.com"
-            >
-              <i data-lucide="mail" aria-hidden="true"></i>
-              Say hello
-            </a>
-          </div>
-
-          <div class="hero-status reveal" aria-live="polite">
-            <span class="status-light" aria-hidden="true"></span>
-            <span id="data-status">Showing verified public profile data</span>
-          </div>
+        <div class="avatar">
+          <img src="assets/avatar.jpg" width="320" height="320" alt="">
         </div>
       </section>
 
-      <section class="signal-strip" aria-label="GitHub profile summary">
-        <div class="signal-grid shell">
-          <div class="signal-item">
-            <span class="signal-value" id="repo-count">7</span>
-            <span class="signal-label">Public repositories</span>
-          </div>
-          <div class="signal-item">
-            <span class="signal-value" id="pr-count">0</span>
-            <span class="signal-label">Merged pull requests</span>
-          </div>
-          <div class="signal-item">
-            <span class="signal-value" id="issue-count">0</span>
-            <span class="signal-label">Issues</span>
-          </div>
-          <div class="signal-item">
-            <span class="signal-value" id="language-count">4+</span>
-            <span class="signal-label">Languages in public work</span>
-          </div>
-          <div class="signal-item">
-            <span class="signal-value" id="github-since">2021</span>
-            <span class="signal-label">On GitHub since</span>
-          </div>
-          <a
-            class="signal-link"
-            href="https://github.com/lapotist?tab=repositories"
-            target="_blank"
-            rel="noreferrer noopener"
-          >
-            All repositories
-            <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-          </a>
+      <section class="section" id="work" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Projects</h2>
+          <a href="https://github.com/lapotist?tab=repositories">All repositories</a>
         </div>
-      </section>
-
-      <section class="work-section" id="work" aria-labelledby="work-title">
-        <div class="shell">
-          <div class="section-heading section-heading-light reveal">
+        <ul class="projects">
+          <li class="project">
             <div>
-              <p class="section-kicker">01 / Selected work</p>
-              <h2 id="work-title">Current project</h2>
+              <h3><a href="/EtymoVocab/">EtymoVocab</a></h3>
+              <p>Look up English words, compare synonyms and antonyms, and trace word origins with interactive maps based on Wiktionary.</p>
             </div>
-            <p>
-              The project I am currently focused on.
-            </p>
-          </div>
-
-          <div class="project-grid">
-            <article class="project-card project-featured reveal" data-repo="open-manim-slides">
-              <div class="project-number" aria-hidden="true">01</div>
-              <div class="project-body">
-                <div class="project-meta">
-                  <span class="tag">Python</span>
-                  <span class="tag tag-muted">Manim</span>
-                </div>
-                <h3>open-manim-slides</h3>
-                <p>
-                  Open slides built with Manim for explainers, demos, and shareable visual lessons.
-                </p>
-                <a
-                  class="project-primary-link"
-                  href="https://github.com/lapotist/open-manim-slides"
-                  target="_blank"
-                  rel="noreferrer noopener"
-                >
-                  Open repository
-                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-                </a>
-              </div>
-              <div class="project-mark" aria-hidden="true">
-                <span>OMS</span>
-                <small>VISUAL / LEARNING</small>
-              </div>
-              <p class="project-updated" data-updated>Public repository</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="about-section" id="about" aria-labelledby="about-title">
-        <div class="about-grid shell">
-          <div class="about-copy reveal">
-            <p class="section-kicker">02 / Whoami</p>
-            <h2 id="about-title">Curious by default.<br>Hands-on by choice.</h2>
-            <p>
-              I'm Lapotist, also known as 小拉. I like cybersecurity, reverse engineering, and games.
-              My public work moves between Minecraft, the web, community tools, and algorithm practice.
-            </p>
-            <a
-              class="text-link"
-              href="https://github.com/lapotist"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              Follow the work on GitHub
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-          </div>
-
-          <div class="terminal reveal" aria-label="Lapotist profile summary">
-            <div class="terminal-header">
-              <span><i data-lucide="terminal" aria-hidden="true"></i> public/profile</span>
-              <span>bash</span>
-            </div>
-            <dl class="terminal-output">
-              <div>
-                <dt><span aria-hidden="true">$</span> whoami</dt>
-                <dd>lapotist / 小拉</dd>
-              </div>
-              <div>
-                <dt><span aria-hidden="true">$</span> interests</dt>
-                <dd>cybersecurity / reverse engineering / games</dd>
-              </div>
-              <div>
-                <dt><span aria-hidden="true">$</span> setup</dt>
-                <dd>Windows / Chrome / VS Code</dd>
-              </div>
-              <div>
-                <dt><span aria-hidden="true">$</span> currently</dt>
-                <dd>Minecraft / web tools / C++</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="activity-section" id="activity" aria-labelledby="activity-title">
-        <div class="activity-grid shell">
-          <div class="activity-heading reveal">
-            <p class="section-kicker">03 / Public activity</p>
-            <h2 id="activity-title">Still building.</h2>
-            <p>Recent public activity, loaded directly from GitHub.</p>
-            <a
-              class="button button-ink"
-              href="https://github.com/lapotist?tab=overview"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <i data-lucide="github" aria-hidden="true"></i>
-              Full activity
-            </a>
-          </div>
-
-          <ol class="activity-list reveal" id="activity-list">
-            <li>
-              <span class="activity-icon"><i data-lucide="git-commit-horizontal" aria-hidden="true"></i></span>
-              <div>
-                <strong>Updated lapotist.github.io</strong>
-                <a href="https://github.com/lapotist/lapotist.github.io">lapotist/lapotist.github.io</a>
-              </div>
-              <time>Recent</time>
-            </li>
-            <li>
-              <span class="activity-icon"><i data-lucide="git-pull-request-arrow" aria-hidden="true"></i></span>
-              <div>
-                <strong>Practiced algorithms in C++</strong>
-                <a href="https://github.com/lapotist/neetcode-submissions-c7l6lrgf">lapotist/neetcode-submissions</a>
-              </div>
-              <time>Recent</time>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="contact-section" id="socials" aria-labelledby="contact-title">
-        <div class="contact-inner shell reveal">
-          <p class="section-kicker">04 / Find me online</p>
-          <h2 id="contact-title">The next idea starts with a message.</h2>
-          <div class="contact-links">
-            <a href="mailto:lapotist@gmail.com">
-              <span><i data-lucide="mail" aria-hidden="true"></i> Email</span>
-              <small>lapotist@gmail.com</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a href="https://github.com/lapotist" target="_blank" rel="noreferrer noopener">
-              <span><i data-lucide="github" aria-hidden="true"></i> GitHub</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a href="https://t.me/lapotist" target="_blank" rel="noreferrer noopener">
-              <span><i data-lucide="send" aria-hidden="true"></i> Telegram</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://www.youtube.com/@lapotist"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="youtube" aria-hidden="true"></i> YouTube</span>
-              <small>@lapotist / main</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://www.youtube.com/@lapotist0"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="archive" aria-hidden="true"></i> YouTube archive</span>
-              <small>@lapotist0</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a href="https://www.twitch.tv/lapotist" target="_blank" rel="noreferrer noopener">
-              <span><i data-lucide="twitch" aria-hidden="true"></i> Twitch</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://www.instagram.com/lapotist/"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="instagram" aria-hidden="true"></i> Instagram</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://www.threads.net/@lapotist"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="at-sign" aria-hidden="true"></i> Threads</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://steamcommunity.com/id/lapotist"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="gamepad-2" aria-hidden="true"></i> Steam</span>
-              <small>lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://lapotist-studio.itch.io/"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="joystick" aria-hidden="true"></i> itch.io</span>
-              <small>Lapotist studio</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-            <a
-              href="https://hypixel.net/members/lapotist.6111564/"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              <span><i data-lucide="blocks" aria-hidden="true"></i> Hypixel</span>
-              <small>@lapotist</small>
-              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="games-section" id="games" aria-labelledby="games-title">
-        <div class="shell">
-          <div class="section-heading games-heading reveal">
+            <ul class="project-links" aria-label="EtymoVocab links">
+              <li><a href="https://github.com/lapotist/EtymoVocab" aria-label="EtymoVocab source code">Source</a></li>
+            </ul>
+          </li>
+          <li class="project">
             <div>
-              <p class="section-kicker">05 / Games I play</p>
-              <h2 id="games-title">Current rotation.</h2>
+              <h3><a href="https://github.com/lapotist/math-manim-slides">Math Manim Slides</a></h3>
+              <p>Animated math lessons in Traditional Chinese. The rendered lessons are drafts awaiting independent review.</p>
             </div>
-            <p>Tactical rounds, open worlds, fast lines, and rhythm charts.</p>
-          </div>
+            <ul class="project-links" aria-label="Math Manim Slides links">
+              <li><a href="https://github.com/lapotist/math-manim-slides#lesson-examples" aria-label="Math Manim Slides lesson examples">Examples</a></li>
+            </ul>
+          </li>
+          <li class="project">
+            <div>
+              <h3><a href="https://github.com/lapotist/open-manim-slides">open-manim-slides</a></h3>
+              <p>A starter framework for building presentations with Manim Slides.</p>
+            </div>
+          </li>
+          <li class="project" id="activity">
+            <div>
+              <h3><a href="https://github.com/jeertmans/manim-slides/pull/664">Manim Slides contribution</a></h3>
+              <p>Fixed a command-line export bug that could leave an HTML presentation blank.</p>
+            </div>
+            <p class="project-date"><time datetime="2026-08-20">Aug 2026</time></p>
+          </li>
+        </ul>
+      </section>
 
-          <div class="games-grid">
-            <a
-              class="game-card reveal"
-              href="https://playvalorant.com/en-us/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official VALORANT website"
-            >
-              <img src="assets/games/valorant.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">01</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Tactical FPS</small>
-                <strong>VALORANT</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.minecraft.net/en-us"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Minecraft website"
-            >
-              <img src="assets/games/minecraft.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">02</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Sandbox survival</small>
-                <strong>Minecraft</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.counter-strike.net/cs2"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Counter-Strike 2 website"
-            >
-              <img src="assets/games/counter-strike-2.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">03</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Tactical FPS</small>
-                <strong>Counter-Strike 2</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.ea.com/games/apex-legends/apex-legends"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Apex Legends website"
-            >
-              <img src="assets/games/apex-legends.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">04</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Battle royale</small>
-                <strong>Apex Legends</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.ubisoft.com/en-us/game/rainbow-six/siege"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Rainbow Six Siege website"
-            >
-              <img src="assets/games/rainbow-six-siege.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">05</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Tactical FPS</small>
-                <strong>Rainbow Six Siege</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.trackmania.com/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Trackmania website"
-            >
-              <img src="assets/games/trackmania.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">06</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Time trial racing</small>
-                <strong>Trackmania</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://www.hollowknight.com/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Hollow Knight website"
-            >
-              <img src="assets/games/hollow-knight.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">07</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Metroidvania</small>
-                <strong>Hollow Knight series</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://hsr.hoyoverse.com/en-us/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Honkai: Star Rail website"
-            >
-              <img src="assets/games/honkai-star-rail.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">08</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Turn-based RPG</small>
-                <strong>Honkai: Star Rail</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://wutheringwaves.kurogames.com/en/main"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Wuthering Waves website"
-            >
-              <img src="assets/games/wuthering-waves.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">09</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Open-world action RPG</small>
-                <strong>Wuthering Waves</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://chunithm.sega.jp/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official CHUNITHM website"
-            >
-              <img src="assets/games/chunithm.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">10</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Arcade rhythm</small>
-                <strong>CHUNITHM</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://pjsekai.sega.jp/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Project SEKAI website"
-            >
-              <img src="assets/games/project-sekai.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">11</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Rhythm / story</small>
-                <strong>Project SEKAI</strong>
-              </span>
-            </a>
-
-            <a
-              class="game-card reveal"
-              href="https://play.google.com/store/apps/details?id=com.PigeonGames.Phigros&amp;hl=en_US"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Visit the official Phigros store page"
-            >
-              <img src="assets/games/phigros.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
-              <span class="game-card-shade" aria-hidden="true"></span>
-              <span class="game-card-top">
-                <span class="game-card-number">12</span>
-                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
-              </span>
-              <span class="game-card-copy">
-                <small>Laneless rhythm</small>
-                <strong>Phigros</strong>
-              </span>
-            </a>
-          </div>
-        </div>
+      <section class="section contact" id="socials" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <a href="mailto:lapotist@gmail.com">lapotist@gmail.com</a>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="footer-inner shell">
-        <p>Lapotist <span aria-hidden="true">/</span> <span data-current-year>2026</span></p>
-        <p>Built in public. Data from the GitHub API.</p>
-        <a href="#top" aria-label="Back to top">
-          Back to top
-          <i data-lucide="arrow-up" aria-hidden="true"></i>
-        </a>
-      </div>
+    <footer class="site-footer shell">
+      <a href="https://github.com/lapotist/lapotist.github.io">Site source</a>
+      <a href="#top">Back to top</a>
     </footer>
-
-    <dialog
-      class="light-mode-warning"
-      id="light-mode-warning"
-      role="dialog"
-      aria-labelledby="light-mode-warning-title"
-      aria-describedby="light-mode-warning-description"
-    >
-      <form class="light-mode-warning-panel" method="dialog">
-        <div class="light-mode-warning-header">
-          <span class="light-mode-warning-code">
-            <i data-lucide="laugh" aria-hidden="true"></i>
-            Light mode / really?
-          </span>
-          <button
-            class="light-mode-warning-close"
-            type="submit"
-            value="cancel"
-            aria-label="Cancel light mode"
-          >
-            <i data-lucide="x" aria-hidden="true"></i>
-          </button>
-        </div>
-
-        <div class="light-mode-warning-body">
-          <span class="light-mode-warning-sun" aria-hidden="true">
-            <i data-lucide="sun"></i>
-          </span>
-          <p class="light-mode-warning-kicker">Questionable taste detected</p>
-          <h2 id="light-mode-warning-title">HAHA. Light mode?</h2>
-          <p id="light-mode-warning-description">
-            Sure. Let's turn your monitor into office lighting. Very brave.
-          </p>
-          <p class="light-mode-warning-motion-note">
-            Reduced motion is on. At least one choice here makes sense.
-          </p>
-        </div>
-
-        <div class="light-mode-warning-actions">
-          <button class="button light-mode-warning-cancel" type="submit" value="cancel" autofocus>
-            Never mind
-          </button>
-          <button class="button light-mode-warning-confirm" id="confirm-light-mode" type="button">
-            <i data-lucide="sun" aria-hidden="true"></i>
-            Yes, really
-          </button>
-        </div>
-      </form>
-    </dialog>
-
-    <div class="flashbang" id="flashbang" aria-hidden="true"></div>
   </body>
 </html>
